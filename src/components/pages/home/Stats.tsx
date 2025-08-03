@@ -33,8 +33,8 @@ export function Stats() {
             <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((stat, index) => (
                 <div key={index} className="stat-item text-center">
-                <p className="text-6xl font-bold text-primary font-display">{stat.value}</p>
-                <p className="mt-2 text-lg text-muted-foreground font-medium">{stat.label}</p>
+                <p className="text-5xl font-bold text-primary font-display">{stat.value}</p>
+                <p className="mt-2 text-base text-muted-foreground font-medium">{stat.label}</p>
                 </div>
             ))}
             </div>

@@ -58,10 +58,10 @@ export function Testimonials() {
     <section id="testimonials" className="testimonials-section py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-6 mb-16">
-          <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">
+          <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">
             Trusted by Developers
           </h2>
-          <p className="text-xl text-muted-foreground">
+          <p className="text-lg text-muted-foreground">
             See what our users are saying about their experience getting their apps to production.
           </p>
         </div>
@@ -76,7 +76,7 @@ export function Testimonials() {
                 <div className="p-4">
                   <Card className="testimonial-card h-full bg-background flex flex-col">
                     <CardContent className="p-8 flex-1 flex flex-col">
-                      <blockquote className="text-xl text-foreground flex-1">
+                      <blockquote className="text-lg text-foreground flex-1">
                         "{testimonial.quote}"
                       </blockquote>
                       <div className="mt-8 flex items-center gap-4">
@@ -88,8 +88,8 @@ export function Testimonials() {
                           className="w-14 h-14 object-cover"
                         />
                         <div>
-                          <p className="font-semibold text-lg">{testimonial.name}</p>
-                          <p className="text-base text-muted-foreground">{testimonial.app}</p>
+                          <p className="font-semibold text-base">{testimonial.name}</p>
+                          <p className="text-sm text-muted-foreground">{testimonial.app}</p>
                         </div>
                       </div>
                     </CardContent>

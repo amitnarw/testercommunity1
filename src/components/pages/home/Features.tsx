@@ -63,8 +63,8 @@ export function Features() {
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div className="space-y-12">
             <div className="space-y-4">
-                <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">Everything You Need to Launch</h2>
-                <p className="text-xl text-muted-foreground">Our platform provides all the tools and testers to meet Google's latest requirements without the headache.</p>
+                <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">Everything You Need to Launch</h2>
+                <p className="text-lg text-muted-foreground">Our platform provides all the tools and testers to meet Google's latest requirements without the headache.</p>
             </div>
             {features.map((feature) => (
               <div key={feature.title} className="feature-item flex gap-6 items-start">
@@ -72,8 +72,8 @@ export function Features() {
                   <feature.icon className="h-8 w-8 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold font-display">{feature.title}</h3>
-                  <p className="text-lg text-muted-foreground mt-2">{feature.description}</p>
+                  <h3 className="text-xl font-bold font-display">{feature.title}</h3>
+                  <p className="text-base text-muted-foreground mt-2">{feature.description}</p>
                 </div>
               </div>
             ))}

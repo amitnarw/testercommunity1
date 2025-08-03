@@ -52,10 +52,10 @@ export function HowItWorks() {
     <section id="how-it-works" className="py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto text-center space-y-6 mb-16">
-          <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">
+          <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">
             A Simple Path to Production
           </h2>
-          <p className="text-xl text-muted-foreground">
+          <p className="text-lg text-muted-foreground">
             Follow these four simple steps to get your app tested and ready for Google Play, hassle-free.
           </p>
         </div>
@@ -65,16 +65,16 @@ export function HowItWorks() {
             <Card key={step.title} className="step-card text-center bg-background border-2 border-transparent hover:border-primary transition-all duration-300 hover:-translate-y-2">
               <CardHeader className="p-8">
                 <div className="mx-auto mb-6 p-4 bg-primary/10 inline-block">
-                  <step.icon className="h-12 w-12 text-primary" />
+                  <step.icon className="h-10 w-10 text-primary" />
                 </div>
-                <CardTitle className="text-2xl font-display">{step.title}</CardTitle>
+                <CardTitle className="text-xl font-display">{step.title}</CardTitle>
                 <CardDescription className="text-base mt-2">{step.description}</CardDescription>
               </CardHeader>
             </Card>
           ))}
         </div>
         <div className="text-center mt-16">
-            <Button asChild size="lg" variant="outline" className="text-lg px-8 py-7 group">
+            <Button asChild size="lg" variant="outline">
                 <Link href="/how-it-works">
                     Learn More
                     <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />

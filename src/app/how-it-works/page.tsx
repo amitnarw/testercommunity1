@@ -79,8 +79,8 @@ export default function HowItWorksPage() {
     <div className="py-24 sm:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto text-center mb-20">
-          <h1 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">How It Works</h1>
-          <p className="mt-6 text-xl text-muted-foreground">
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">How It Works</h1>
+          <p className="mt-6 text-lg text-muted-foreground">
             A simple, straightforward process to get your app ready for Google Play.
           </p>
         </div>
@@ -97,8 +97,8 @@ export default function HowItWorksPage() {
               <div key={index} className="step-item flex items-start md:gap-12">
                 
                 <div className={`step-content w-full md:w-1/2 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left md:order-3'}`}>
-                  <h3 className="text-3xl font-bold font-display">{step.title}</h3>
-                  <p className="mt-4 text-lg text-muted-foreground">{step.description}</p>
+                  <h3 className="text-2xl font-bold font-display">{step.title}</h3>
+                  <p className="mt-4 text-base text-muted-foreground">{step.description}</p>
                 </div>
 
                 <div className="step-icon flex-shrink-0 z-10 mx-auto absolute left-8 -translate-x-1/2 md:relative md:left-auto md:translate-x-0">

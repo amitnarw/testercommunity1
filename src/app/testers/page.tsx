@@ -24,10 +24,10 @@ export default function TestersPage() {
       <section className="py-24 sm:py-32 bg-secondary relative grainy overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">
               Our Global Community of Testers
             </h1>
-            <p className="mt-6 text-xl text-muted-foreground">
+            <p className="mt-6 text-lg text-muted-foreground">
               We connect you with a diverse, verified, and engaged community of real Android users ready to help you build a better app.
             </p>
           </div>
@@ -42,8 +42,8 @@ export default function TestersPage() {
                        <div className="p-4 bg-primary/10 inline-block mb-6">
                             <benefit.icon className="h-10 w-10 text-primary" />
                        </div>
-                       <h3 className="text-2xl font-bold font-display">{benefit.title}</h3>
-                       <p className="mt-3 text-lg text-muted-foreground">{benefit.description}</p>
+                       <h3 className="text-xl font-bold font-display">{benefit.title}</h3>
+                       <p className="mt-3 text-base text-muted-foreground">{benefit.description}</p>
                    </div>
                ))}
            </div>
@@ -53,8 +53,8 @@ export default function TestersPage() {
       <section className="py-24 sm:py-32 bg-secondary">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto text-center mb-16">
-            <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">Meet Some of Our Testers</h2>
-            <p className="mt-6 text-xl text-muted-foreground">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">Meet Some of Our Testers</h2>
+            <p className="mt-6 text-lg text-muted-foreground">
               A snapshot of our diverse community members from around the world.
             </p>
           </div>
@@ -68,7 +68,7 @@ export default function TestersPage() {
                   height={150}
                   className="mx-auto w-36 h-36 object-cover"
                 />
-                <h4 className="mt-4 text-xl font-semibold">{tester.name}</h4>
+                <h4 className="mt-4 text-lg font-semibold">{tester.name}</h4>
               </div>
             ))}
           </div>
@@ -78,12 +78,12 @@ export default function TestersPage() {
       <section className="py-24 sm:py-32">
         <div className="container mx-auto px-4 md:px-6">
             <div className="max-w-4xl mx-auto text-center bg-primary/10 p-12">
-                <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">Ready to Connect with Testers?</h2>
-                <p className="mt-6 text-xl text-muted-foreground">
+                <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-display">Ready to Connect with Testers?</h2>
+                <p className="mt-6 text-lg text-muted-foreground">
                     Get started today and fulfill Google's testing requirements in just 14 days.
                 </p>
                 <div className="mt-10">
-                    <Button asChild size="lg" className="text-lg">
+                    <Button asChild size="lg">
                         <Link href="/plans">See Our Plans</Link>
                     </Button>
                 </div>

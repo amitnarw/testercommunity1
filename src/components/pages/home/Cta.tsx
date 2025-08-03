@@ -27,14 +27,14 @@ export function Cta() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="bg-primary text-primary-foreground p-12 md:p-24 text-center">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-display">
               Ready to Launch Your App?
             </h2>
-            <p className="mt-6 text-xl text-primary-foreground/80">
+            <p className="mt-6 text-lg text-primary-foreground/80">
               Join our community and get your app production-ready in just 14 days. Stop worrying about policies and start focusing on your product.
             </p>
             <div className="mt-10">
-              <Button asChild size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 text-xl px-10 py-8 group">
+              <Button asChild size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 text-lg px-10 py-7 group">
                 <Link href="#">
                   Get Started for Free
                   <ArrowRight className="ml-2 h-6 w-6 transition-transform group-hover:translate-x-2" />

@@ -37,10 +37,10 @@ export default function ResourcesPage() {
       <section className="py-24 sm:py-32 bg-secondary relative grainy overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl font-display">
               Developer Resources
             </h1>
-            <p className="mt-6 text-xl text-muted-foreground">
+            <p className="mt-6 text-lg text-muted-foreground">
               Guides, checklists, and documentation to help you succeed on your app launch journey.
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function ResourcesPage() {
                     <resource.icon className="h-5 w-5" />
                     <span>{resource.type}</span>
                   </div>
-                  <CardTitle className="text-2xl font-bold font-display">{resource.title}</CardTitle>
+                  <CardTitle className="text-xl font-bold font-display">{resource.title}</CardTitle>
                   <CardDescription className="mt-4 text-base">{resource.description}</CardDescription>
                 </CardContent>
                 <CardFooter className="p-8 pt-0">

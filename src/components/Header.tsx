@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
@@ -15,13 +15,13 @@ const navLinks = [
   { href: '/plans', label: 'Pricing' },
   { href: '/testers', label: 'Testers' },
   { href: '/blog', label: 'Blog' },
-  { href: '/support', label: 'Support' },
 ];
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
 
   useGSAP(() => {
     gsap.fromTo('.header-anim', 
@@ -29,6 +29,21 @@ export function Header() {
       { y: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.1, delay: 0.5 }
     );
   }, []);
+  
+  useGSAP(() => {
+    if (isMenuOpen) {
+      gsap.fromTo(mobileMenuRef.current, 
+        { y: -30, opacity: 0, display: 'none' },
+        { y: 0, opacity: 1, display: 'block', duration: 0.3, ease: 'power2.out' }
+      );
+    } else {
+      gsap.to(mobileMenuRef.current, 
+        { y: -30, opacity: 0, duration: 0.3, ease: 'power2.in', onComplete: () => {
+          gsap.set(mobileMenuRef.current, { display: 'none' });
+        }}
+      );
+    }
+  }, [isMenuOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -65,10 +80,10 @@ export function Header() {
         </nav>
         <div className="hidden md:flex items-center gap-2">
             <ThemeSwitcher className="header-anim"/>
-            <Button variant="ghost" asChild className="header-anim text-lg">
+            <Button variant="ghost" asChild className="header-anim">
                 <Link href="#">Log in</Link>
             </Button>
-            <Button asChild className="header-anim text-lg" size="lg">
+            <Button asChild className="header-anim" size="default">
                 <Link href="#">Sign Up</Link>
             </Button>
         </div>
@@ -76,34 +91,32 @@ export function Header() {
           {isMenuOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
         </Button>
       </div>
-      {isMenuOpen && (
-        <div className="md:hidden">
-          <nav className="flex flex-col items-center gap-8 py-8 bg-background border-t">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={cn(
-                  'text-xl font-medium transition-colors hover:text-primary',
-                   pathname === link.href ? 'text-primary' : 'text-muted-foreground'
-                )}
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="flex flex-col gap-6 w-full px-8 mt-4">
-                 <Button variant="ghost" asChild size="lg" className="text-xl">
-                    <Link href="#" onClick={() => setIsMenuOpen(false)}>Log in</Link>
-                </Button>
-                <Button asChild size="lg" className="text-xl">
-                    <Link href="#" onClick={() => setIsMenuOpen(false)}>Sign Up</Link>
-                </Button>
-                <ThemeSwitcher className="mx-auto"/>
-            </div>
-          </nav>
-        </div>
-      )}
+      <div ref={mobileMenuRef} className="hidden md:hidden">
+        <nav className="flex flex-col items-center gap-8 py-8 bg-background border-t">
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className={cn(
+                'text-lg font-medium transition-colors hover:text-primary',
+                 pathname === link.href ? 'text-primary' : 'text-muted-foreground'
+              )}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              {link.label}
+            </Link>
+          ))}
+          <div className="flex flex-col gap-6 w-full px-8 mt-4">
+               <Button variant="ghost" asChild size="lg" className="text-lg">
+                  <Link href="#" onClick={() => setIsMenuOpen(false)}>Log in</Link>
+              </Button>
+              <Button asChild size="lg" className="text-lg">
+                  <Link href="#" onClick={() => setIsMenuOpen(false)}>Sign Up</Link>
+              </Button>
+              <ThemeSwitcher className="mx-auto"/>
+          </div>
+        </nav>
+      </div>
     </header>
   );
 }

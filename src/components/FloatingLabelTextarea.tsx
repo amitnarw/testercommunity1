@@ -12,10 +12,10 @@ export const FloatingLabelTextarea = React.forwardRef<HTMLTextAreaElement, Float
   ({ id, label, className, ...props }, ref) => {
     return (
       <div className="relative">
-        <Textarea ref={ref} id={id} className={cn("peer", className)} {...props} />
+        <Textarea ref={ref} id={id} className={cn("peer pt-6", className)} {...props} />
         <Label
           htmlFor={id}
-          className="absolute text-lg text-muted-foreground duration-300 transform -translate-y-4 scale-75 top-5 z-10 origin-[0] bg-background px-2 left-2 peer-focus:px-2 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:-translate-y-1/2 peer-placeholder-shown:top-1/2 peer-focus:top-5 peer-focus:scale-75 peer-focus:-translate-y-4"
+          className="absolute text-base text-muted-foreground duration-300 transform -translate-y-4 scale-75 top-5 z-10 origin-[0] bg-background px-2 left-2 peer-focus:px-2 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:-translate-y-1/2 peer-placeholder-shown:top-[1.25rem] peer-focus:top-5 peer-focus:scale-75 peer-focus:-translate-y-4"
         >
           {label}
         </Label>
