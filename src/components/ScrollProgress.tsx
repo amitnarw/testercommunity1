@@ -21,7 +21,7 @@ export function ScrollProgress() {
   });
 
   return (
-    <div className="fixed top-0 left-0 z-50 w-full h-1">
+    <div className="fixed top-0 left-0 z-[60] w-full h-1">
       <div 
         className="h-full bg-primary"
         style={{ width: `${progress}%`}}

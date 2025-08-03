@@ -32,7 +32,7 @@ export function Hero() {
               Get Your Android App Tested By <span className="text-primary">Real People</span>
             </h1>
             <p className="hero-anim text-lg text-muted-foreground max-w-2xl mx-auto mt-8">
-              Effortlessly meet Google's 14-day closed testing requirement with our global community of verified testers. Go from testing to production faster.
+              Effortlessly meet Google's 14-day closed testing requirement with our global community of verified testers. Go from testing to production faster with our web platform or Android app.
             </p>
             <div className="hero-anim flex flex-col sm:flex-row gap-4 mt-10 justify-center items-center">
               <Button asChild size="lg">
