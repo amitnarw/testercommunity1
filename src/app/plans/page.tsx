@@ -7,7 +7,7 @@ const features = [
     "Priority support", "Multiple app submissions", "Dedicated account manager"
 ]
 
-export default function PlansPage() {
+export default function PricingPage() {
     return (
         <div className="py-24 sm:py-32">
             <Pricing />

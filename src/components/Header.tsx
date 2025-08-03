@@ -12,7 +12,7 @@ import gsap from 'gsap';
 import { ThemeSwitcher } from './ThemeSwitcher';
 
 const navLinks = [
-  { href: '/plans', label: 'Pricing' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/testers', label: 'Testers' },
   { href: '/blog', label: 'Blog' },
 ];
@@ -81,10 +81,10 @@ export function Header() {
         <div className="hidden md:flex items-center gap-2">
             <ThemeSwitcher className="header-anim"/>
             <Button variant="ghost" asChild className="header-anim">
-                <Link href="#">Log in</Link>
+                <Link href="/login">Log in</Link>
             </Button>
             <Button asChild className="header-anim" size="default">
-                <Link href="#">Sign Up</Link>
+                <Link href="/signup">Sign Up</Link>
             </Button>
         </div>
         <Button variant="ghost" size="icon" className="md:hidden" onClick={toggleMenu} aria-label="Toggle menu">
@@ -108,10 +108,10 @@ export function Header() {
           ))}
           <div className="flex flex-col gap-6 w-full px-8 mt-4">
                <Button variant="ghost" asChild size="lg" className="text-lg">
-                  <Link href="#" onClick={() => setIsMenuOpen(false)}>Log in</Link>
+                  <Link href="/login" onClick={() => setIsMenuOpen(false)}>Log in</Link>
               </Button>
               <Button asChild size="lg" className="text-lg">
-                  <Link href="#" onClick={() => setIsMenuOpen(false)}>Sign Up</Link>
+                  <Link href="/signup" onClick={() => setIsMenuOpen(false)}>Sign Up</Link>
               </Button>
               <ThemeSwitcher className="mx-auto"/>
           </div>
