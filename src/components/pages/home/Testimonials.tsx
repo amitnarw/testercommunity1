@@ -13,28 +13,28 @@ const testimonials = [
     name: 'Jane Doe',
     app: 'PhotoEditor Pro',
     quote: 'This service was a lifesaver! We met the 14-day requirement in no time. Highly recommended for any developer looking to launch smoothly on Google Play.',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&h=100&auto=format&fit=crop',
     aiHint: 'woman portrait'
   },
   {
     name: 'John Smith',
     app: 'TaskMaster',
     quote: 'The process was incredibly simple and the testers were genuinely helpful. We got great feedback, fixed crucial bugs, and got approved on our first attempt.',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=100&h=100&auto=format&fit=crop',
     aiHint: 'man portrait'
   },
   {
     name: 'Alex Johnson',
     app: 'FitTrack',
     quote: 'I was stuck for weeks trying to find enough testers. This platform solved my problem in a day. The dashboard made it easy to track progress. Amazing!',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=100&h=100&auto=format&fit=crop',
     aiHint: 'person portrait'
   },
    {
     name: 'Emily White',
     app: 'RecipeFinder',
     quote: 'As a solo developer, finding 20 testers was my biggest hurdle. TestersCommunity made it effortless. The feedback was insightful and professional.',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&h=100&auto=format&fit=crop',
     aiHint: 'woman developer'
   },
 ];
@@ -85,8 +85,7 @@ export function Testimonials() {
                           alt={testimonial.name}
                           width={56}
                           height={56}
-                          className="w-14 h-14"
-                          data-ai-hint={testimonial.aiHint}
+                          className="w-14 h-14 object-cover"
                         />
                         <div>
                           <p className="font-semibold text-lg">{testimonial.name}</p>

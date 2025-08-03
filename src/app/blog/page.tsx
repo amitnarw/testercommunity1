@@ -9,42 +9,42 @@ const blogPosts = [
     title: "Understanding Google's 20 Tester Requirement",
     date: "October 26, 2023",
     summary: "A deep dive into the recent changes in Google Play's policy and what it means for new app developers.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "developer coding",
   },
   {
     title: "How to Find and Manage Beta Testers for Your App",
     date: "October 20, 2023",
     summary: "Tips and tricks for recruiting the right testers and keeping them engaged during the testing period.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "mobile app user",
   },
   {
     title: "From Closed Testing to Production: A Step-by-Step Guide",
     date: "October 15, 2023",
     summary: "Navigate the final steps of app submission after you've successfully completed the 14-day testing period.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1542393545-10f5cde2c810?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "checklist planning",
   },
   {
     title: "Why Community Testing is More Effective than Paid Services",
     date: "October 10, 2023",
     summary: "Discover the benefits of using a community-driven platform for authentic feedback and faster approvals.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1521737852577-6848d7195255?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "people community",
   },
   {
     title: "Top 5 Mistakes to Avoid When Launching Your App",
     date: "October 05, 2023",
     summary: "Learn from common pitfalls to ensure a smooth launch and positive user reception for your new application.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1559526324-c1f275fbfa32?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "warning sign",
   },
   {
     title: "The Art of Gathering Meaningful User Feedback",
     date: "September 28, 2023",
     summary: "Techniques for collecting actionable insights from your beta testers to build a better, more successful app.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "user interview",
   }
 ];
@@ -70,7 +70,6 @@ export default function BlogPage() {
                   width={600}
                   height={400}
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  data-ai-hint={post.aiHint}
                 />
               </CardHeader>
               <CardContent className="flex-1 p-6">

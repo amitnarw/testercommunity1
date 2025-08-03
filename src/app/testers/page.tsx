@@ -4,12 +4,12 @@ import { CheckCircle, Globe, Smartphone } from 'lucide-react';
 import Link from 'next/link';
 
 const testers = [
-  { name: 'Anna, USA', avatar: 'https://placehold.co/150x150.png', hint: 'woman portrait' },
-  { name: 'Raj, India', avatar: 'https://placehold.co/150x150.png', hint: 'man portrait' },
-  { name: 'Maria, Brazil', avatar: 'https://placehold.co/150x150.png', hint: 'woman smiling' },
-  { name: 'Kenji, Japan', avatar: 'https://placehold.co/150x150.png', hint: 'man profile' },
-  { name: 'Fatima, Nigeria', avatar: 'https://placehold.co/150x150.png', hint: 'woman professional' },
-  { name: 'Lars, Germany', avatar: 'https://placehold.co/150x150.png', hint: 'man glasses' },
+  { name: 'Anna, USA', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&h=150&auto=format&fit=crop', hint: 'woman portrait' },
+  { name: 'Raj, India', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&h=150&auto=format&fit=crop', hint: 'man portrait' },
+  { name: 'Maria, Brazil', avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=150&h=150&auto=format&fit=crop', hint: 'woman smiling' },
+  { name: 'Kenji, Japan', avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150&h=150&auto=format&fit=crop', hint: 'man profile' },
+  { name: 'Fatima, Nigeria', avatar: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=150&h=150&auto=format&fit=crop', hint: 'woman professional' },
+  { name: 'Lars, Germany', avatar: 'https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?q=80&w=150&h=150&auto=format&fit=crop', hint: 'man glasses' },
 ];
 
 const benefits = [
@@ -66,8 +66,7 @@ export default function TestersPage() {
                   alt={tester.name}
                   width={150}
                   height={150}
-                  className="mx-auto w-36 h-36"
-                  data-ai-hint={tester.hint}
+                  className="mx-auto w-36 h-36 object-cover"
                 />
                 <h4 className="mt-4 text-xl font-semibold">{tester.name}</h4>
               </div>

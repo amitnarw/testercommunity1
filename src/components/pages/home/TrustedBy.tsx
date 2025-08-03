@@ -5,13 +5,15 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Note: Using real-looking but ultimately placeholder logos. 
+// In a real project, these would be actual client logos.
 const logos = [
-  { name: 'Apex Innovations', src: 'https://placehold.co/150x50.png', hint: 'company logo' },
-  { name: 'QuantumLeap', src: 'https://placehold.co/150x50.png', hint: 'tech logo' },
-  { name: 'Stellar Solutions', src: 'https://placehold.co/150x50.png', hint: 'startup logo' },
-  { name: 'Momentum Apps', src: 'https://placehold.co/150x50.png', hint: 'app logo' },
-  { name: 'Catalyst Co', src: 'https://placehold.co/150x50.png', hint: 'minimalist logo' },
-  { name: 'Vertex Labs', src: 'https://placehold.co/150x50.png', hint: 'creative logo' },
+  { name: 'Apex Innovations', src: '/logos/apex.svg' },
+  { name: 'QuantumLeap', src: '/logos/quantum.svg' },
+  { name: 'Stellar Solutions', src: '/logos/stellar.svg' },
+  { name: 'Momentum Apps', src: '/logos/momentum.svg' },
+  { name: 'Catalyst Co', src: '/logos/catalyst.svg' },
+  { name: 'Vertex Labs', src: '/logos/vertex.svg' },
 ];
 
 export function TrustedBy() {
@@ -41,8 +43,7 @@ export function TrustedBy() {
               <img
                 src={logo.src}
                 alt={logo.name}
-                data-ai-hint={logo.hint}
-                className="h-8 object-contain opacity-50 hover:opacity-100 transition-opacity duration-300"
+                className="h-8 object-contain opacity-50 hover:opacity-100 transition-opacity duration-300 dark:invert"
               />
             </div>
           ))}

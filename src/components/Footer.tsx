@@ -30,7 +30,7 @@ export function Footer() {
               <h4 className="font-semibold text-lg">Product</h4>
               <ul className="space-y-3">
                 <li><Link href="/how-it-works" className="text-base text-muted-foreground hover:text-foreground">How It Works</Link></li>
-                <li><Link href="/plans" className="text-base text-muted-foreground hover:text-foreground">Plans</Link></li>
+                <li><Link href="/plans" className="text-base text-muted-foreground hover:text-foreground">Pricing</Link></li>
                 <li><Link href="/testers" className="text-base text-muted-foreground hover:text-foreground">Testers</Link></li>
                 <li><Link href="/faq" className="text-base text-muted-foreground hover:text-foreground">FAQ</Link></li>
               </ul>

@@ -10,7 +10,7 @@ const resources = [
     title: 'The Ultimate Guide to Google Play Testing',
     description: 'Our comprehensive guide covering everything you need to know about navigating the closed testing process.',
     icon: BookOpen,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1524995767962-b1f82b1c716b?q=80&w=600&h=400&auto=format&fit=crop',
     aiHint: 'book cover'
   },
   {
@@ -18,7 +18,7 @@ const resources = [
     title: 'Pre-Launch Checklist for Android Apps',
     description: 'A step-by-step checklist to ensure you have everything in place before you submit your app for review.',
     icon: CheckSquare,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1562654533-2826a316e024?q=80&w=600&h=400&auto=format&fit=crop',
     aiHint: 'checklist document'
   },
   {
@@ -26,7 +26,7 @@ const resources = [
     title: 'TestersCommunity API & Integration',
     description: 'Explore our platform documentation to automate your testing workflows and integrate with your CI/CD pipeline.',
     icon: BookOpen,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=600&h=400&auto=format&fit=crop',
     aiHint: 'code documentation'
   },
 ];
@@ -59,7 +59,6 @@ export default function ResourcesPage() {
                     width={600}
                     height={400}
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    data-ai-hint={resource.aiHint}
                   />
                 </CardHeader>
                 <CardContent className="flex-1 p-8">

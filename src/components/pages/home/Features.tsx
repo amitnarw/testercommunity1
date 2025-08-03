@@ -80,9 +80,8 @@ export function Features() {
           </div>
           <div className="features-image-container">
             <Image
-              src="https://placehold.co/800x1000.png"
+              src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=800&h=1000&auto=format&fit=crop"
               alt="Feature illustration showing a dashboard with analytics and user data."
-              data-ai-hint="dashboard analytics"
               width={800}
               height={1000}
               className="w-full h-full object-cover"

@@ -12,10 +12,10 @@ import gsap from 'gsap';
 import { ThemeSwitcher } from './ThemeSwitcher';
 
 const navLinks = [
-  { href: '/how-it-works', label: 'How It Works' },
-  { href: '/plans', label: 'Plans' },
+  { href: '/plans', label: 'Pricing' },
   { href: '/testers', label: 'Testers' },
-  { href: '/faq', label: 'FAQ' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/support', label: 'Support' },
 ];
 
 export function Header() {
