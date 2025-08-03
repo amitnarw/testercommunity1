@@ -35,16 +35,16 @@ const steps = [
 
 export function HowItWorks() {
   useGSAP(() => {
-    gsap.from('.step-card', {
+    gsap.from(".step-card", {
       scrollTrigger: {
-        trigger: '.steps-grid',
-        start: 'top 85%',
-        toggleActions: 'play none none none',
+        trigger: ".steps-grid",
+        start: "top 85%",
+        toggleActions: "play none none none",
       },
       opacity: 0,
       y: 60,
-      stagger: 0.2,
-      duration: 0.8
+      duration: 0.8,
+      stagger: 0.2, // The stagger property should be directly in the animation vars
     });
   }, []);
 
