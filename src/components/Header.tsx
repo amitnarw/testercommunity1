@@ -13,7 +13,9 @@ import { ThemeSwitcher } from './ThemeSwitcher';
 
 const navLinks = [
   { href: '/how-it-works', label: 'How It Works' },
-  { href: '/#pricing', label: 'Pricing' },
+  { href: '/plans', label: 'Plans' },
+  { href: '/testers', label: 'Testers' },
+  { href: '/resources', label: 'Resources' },
   { href: '/faq', label: 'FAQ' },
   { href: '/blog', label: 'Blog' },
   { href: '/support', label: 'Support' },
