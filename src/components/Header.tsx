@@ -12,13 +12,13 @@ import gsap from 'gsap';
 import { ThemeSwitcher } from './ThemeSwitcher';
 
 const navLinks = [
-  { href: '/how-it-works', label: 'How It Works' },
-  { href: '/plans', label: 'Plans' },
-  { href: '/testers', label: 'Testers' },
-  { href: '/resources', label: 'Resources' },
-  { href: '/faq', label: 'FAQ' },
-  { href: '/blog', label: 'Blog' },
-  { href: '/support', label: 'Support' },
+  { href: '/how-it-works', label: 'How It Works', priority: true },
+  { href: '/plans', label: 'Plans', priority: true },
+  { href: '/testers', label: 'Testers', priority: false },
+  { href: '/resources', label: 'Resources', priority: false },
+  { href: '/faq', label: 'FAQ', priority: true },
+  { href: '/blog', label: 'Blog', priority: false },
+  { href: '/support', label: 'Support', priority: true },
 ];
 
 export function Header() {
@@ -52,14 +52,15 @@ export function Header() {
     >
       <div className="container mx-auto flex h-24 items-center justify-between px-4 md:px-6">
         <Logo className="header-anim" />
-        <nav className="hidden items-center gap-2 lg:gap-6 md:flex">
-          {navLinks.map((link, index) => (
+        <nav className="hidden items-center gap-1 xl:gap-4 md:flex">
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
                 'header-anim text-base font-medium transition-colors hover:text-primary',
-                pathname === link.href ? 'text-primary' : 'text-muted-foreground'
+                pathname === link.href ? 'text-primary' : 'text-muted-foreground',
+                !link.priority && 'hidden lg:block'
               )}
             >
               {link.label}

@@ -26,23 +26,23 @@ export default function SupportPage() {
             </form>
           </div>
 
-          <div className="space-y-10">
-             <h2 className="text-4xl font-bold mb-8 font-display text-center">Our Information</h2>
-            <div className="flex items-start gap-6">
+          <div className="space-y-10 flex flex-col items-center text-center md:items-start md:text-left">
+             <h2 className="text-4xl font-bold mb-8 font-display text-center md:text-left w-full">Our Information</h2>
+            <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
               <Mail className="h-8 w-8 text-primary mt-1 flex-shrink-0" />
               <div>
                 <h3 className="font-semibold text-2xl font-display">Email</h3>
                 <p className="text-lg text-muted-foreground">support@testerscommunity.com</p>
               </div>
             </div>
-             <div className="flex items-start gap-6">
+             <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
               <Phone className="h-8 w-8 text-primary mt-1 flex-shrink-0" />
               <div>
                 <h3 className="font-semibold text-2xl font-display">Phone</h3>
                 <p className="text-lg text-muted-foreground">+1 (555) 123-4567</p>
               </div>
             </div>
-             <div className="flex items-start gap-6">
+             <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
               <MapPin className="h-8 w-8 text-primary mt-1 flex-shrink-0" />
               <div>
                 <h3 className="font-semibold text-2xl font-display">Address</h3>
