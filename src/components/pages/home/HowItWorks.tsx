@@ -1,14 +1,9 @@
 'use client';
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { UserPlus, Send, ListPlus, CheckCircle } from "lucide-react";
-import { useGSAP } from "@gsap/react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const steps = [
   {
@@ -34,24 +29,6 @@ const steps = [
 ];
 
 export function HowItWorks() {
-  useGSAP(() => {
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".steps-grid",
-        start: "top 85%",
-        toggleActions: "play none none none",
-      }
-    });
-
-    tl.from(".step-card", {
-      opacity: 0,
-      y: 60,
-      duration: 0.8,
-      stagger: 0.2,
-      ease: "power3.out"
-    });
-  }, []);
-
   return (
     <section id="how-it-works" className="py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
