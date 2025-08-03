@@ -20,6 +20,10 @@ const faqs = [
   {
     question: "What happens after the 14 days?",
     answer: "Once you have successfully completed the 14-day testing period with 20+ testers, you will be eligible to apply for production access for your app in the Google Play Console."
+  },
+  {
+    question: "Is this service compliant with Google's policies?",
+    answer: "Yes, our service is designed to be fully compliant with the Google Play Console's policies for closed testing. We facilitate genuine testing from real users."
   }
 ];
 
@@ -27,19 +31,21 @@ export default function FaqPage() {
   return (
     <div className="py-24 sm:py-32">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="max-w-3xl mx-auto text-center mb-16">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Frequently Asked Questions</h1>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Find answers to common questions about our service.
+        <div className="max-w-4xl mx-auto text-center mb-20">
+          <h1 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">Frequently Asked Questions</h1>
+          <p className="mt-6 text-xl text-muted-foreground">
+            Find answers to common questions about our service and Google's requirements.
           </p>
         </div>
 
-        <div className="max-w-3xl mx-auto">
-          <Accordion type="single" collapsible className="w-full">
+        <div className="max-w-4xl mx-auto">
+          <Accordion type="single" collapsible className="w-full space-y-4">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-lg font-medium text-left">{faq.question}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground">
+              <AccordionItem key={index} value={`item-${index}`} className="border-b">
+                <AccordionTrigger className="text-xl font-medium text-left hover:no-underline py-6">
+                  {faq.question}
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground text-lg pb-6">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

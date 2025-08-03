@@ -12,22 +12,22 @@ const features = [
   {
     icon: Users,
     title: 'Verified Testers',
-    description: 'Access a community of real, verified Android users.',
+    description: 'Access a community of real, verified Android users from diverse backgrounds to ensure quality feedback.',
   },
   {
     icon: Globe,
     title: 'Global Access',
-    description: 'Get testers from different regions to ensure compatibility.',
+    description: 'Get testers from different regions and device types to ensure broad app compatibility and performance.',
   },
   {
     icon: ShieldCheck,
     title: 'Production-Ready',
-    description: 'Meet Google\'s 14-day testing requirement with confidence.',
+    description: 'Meet Google\'s 14-day, 20-tester requirement with confidence and get to production faster.',
   },
   {
     icon: Check,
     title: 'Simple Process',
-    description: 'Our streamlined platform makes it easy to get started.',
+    description: 'Our streamlined platform makes it dead simple to submit your app and track testing progress.',
   },
 ];
 
@@ -41,11 +41,11 @@ export function Features() {
       },
       opacity: 0,
       y: 50,
-      stagger: 0.1,
+      stagger: 0.15,
       duration: 0.8
     });
 
-    gsap.from('.features-image', {
+    gsap.from('.features-image-container', {
         scrollTrigger: {
             trigger: '.features-section',
             start: 'top 70%',
@@ -60,32 +60,32 @@ export function Features() {
   return (
     <section id="features" className="features-section py-24 sm:py-32">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8">
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+          <div className="space-y-12">
             <div className="space-y-4">
-                <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Everything You Need to Launch</h2>
-                <p className="text-muted-foreground">Our platform provides all the tools to meet Google's requirements.</p>
+                <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">Everything You Need to Launch</h2>
+                <p className="text-xl text-muted-foreground">Our platform provides all the tools and testers to meet Google's latest requirements without the headache.</p>
             </div>
             {features.map((feature) => (
-              <div key={feature.title} className="feature-item flex gap-4 items-start">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <feature.icon className="h-6 w-6 text-primary" />
+              <div key={feature.title} className="feature-item flex gap-6 items-start">
+                <div className="p-3 bg-primary/10 flex-shrink-0">
+                  <feature.icon className="h-8 w-8 text-primary" />
                 </div>
                 <div>
-                  <h3 className="font-semibold">{feature.title}</h3>
-                  <p className="text-muted-foreground">{feature.description}</p>
+                  <h3 className="text-2xl font-bold font-display">{feature.title}</h3>
+                  <p className="text-lg text-muted-foreground mt-2">{feature.description}</p>
                 </div>
               </div>
             ))}
           </div>
-          <div>
+          <div className="features-image-container">
             <Image
-              src="https://placehold.co/800x800.png"
-              alt="Feature illustration"
+              src="https://placehold.co/800x1000.png"
+              alt="Feature illustration showing a dashboard with analytics and user data."
               data-ai-hint="dashboard analytics"
               width={800}
-              height={800}
-              className="features-image rounded-xl shadow-2xl"
+              height={1000}
+              className="w-full h-full object-cover"
             />
           </div>
         </div>

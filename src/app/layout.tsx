@@ -1,12 +1,22 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Space_Grotesk } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { Toaster } from '@/components/ui/toaster';
 import { GsapProvider } from '@/components/GsapProvider';
+import { ThemeProvider } from '@/components/ThemeProvider';
+import { ScrollProgress } from '@/components/ScrollProgress';
 
-const inter = Inter({ subsets: ['latin'] });
+const inter = Inter({ 
+  subsets: ['latin'],
+  variable: '--font-inter',
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-space-grotesk',
+});
 
 export const metadata: Metadata = {
   title: 'TestersCommunity - Get Your App Tested by Real Users',
@@ -20,14 +30,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
-        <GsapProvider>
-          <Header />
-          <main>{children}</main>
-          <Footer />
-          <Toaster />
-        </GsapProvider>
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans`}>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <GsapProvider>
+            <ScrollProgress />
+            <Header />
+            <main>{children}</main>
+            <Footer />
+            <Toaster />
+          </GsapProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

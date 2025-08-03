@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -11,23 +12,30 @@ const testimonials = [
   {
     name: 'Jane Doe',
     app: 'PhotoEditor Pro',
-    quote: 'This service was a lifesaver! We met the 14-day requirement in no time. Highly recommended for any developer.',
+    quote: 'This service was a lifesaver! We met the 14-day requirement in no time. Highly recommended for any developer looking to launch smoothly on Google Play.',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'woman portrait'
   },
   {
     name: 'John Smith',
     app: 'TaskMaster',
-    quote: 'The process was incredibly simple and the testers were genuinely helpful. We got great feedback and got approved quickly.',
+    quote: 'The process was incredibly simple and the testers were genuinely helpful. We got great feedback, fixed crucial bugs, and got approved on our first attempt.',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'man portrait'
   },
   {
     name: 'Alex Johnson',
     app: 'FitTrack',
-    quote: 'I was stuck for weeks trying to find enough testers. This platform solved my problem in a day. Amazing!',
+    quote: 'I was stuck for weeks trying to find enough testers. This platform solved my problem in a day. The dashboard made it easy to track progress. Amazing!',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'person portrait'
+  },
+   {
+    name: 'Emily White',
+    app: 'RecipeFinder',
+    quote: 'As a solo developer, finding 20 testers was my biggest hurdle. TestersCommunity made it effortless. The feedback was insightful and professional.',
+    avatar: 'https://placehold.co/100x100.png',
+    aiHint: 'woman developer'
   },
 ];
 
@@ -47,42 +55,53 @@ export function Testimonials() {
   }, []);
 
   return (
-    <section id="testimonials" className="testimonials-section py-24 sm:py-32">
+    <section id="testimonials" className="testimonials-section py-24 sm:py-32 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="max-w-3xl mx-auto text-center space-y-4 mb-12">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+        <div className="max-w-4xl mx-auto text-center space-y-6 mb-16">
+          <h2 className="text-5xl font-bold tracking-tight sm:text-6xl font-display">
             Trusted by Developers
           </h2>
-          <p className="text-muted-foreground md:text-xl/relaxed">
-            See what our users are saying about their experience.
+          <p className="text-xl text-muted-foreground">
+            See what our users are saying about their experience getting their apps to production.
           </p>
         </div>
 
-        <div className="grid gap-8 lg:grid-cols-3">
-          {testimonials.map((testimonial) => (
-            <Card key={testimonial.name} className="testimonial-card">
-              <CardContent className="pt-6">
-                <blockquote className="text-foreground">
-                  "{testimonial.quote}"
-                </blockquote>
-                <div className="mt-6 flex items-center gap-4">
-                  <Image
-                    src={testimonial.avatar}
-                    alt={testimonial.name}
-                    width={48}
-                    height={48}
-                    className="rounded-full"
-                    data-ai-hint={testimonial.aiHint}
-                  />
-                  <div>
-                    <p className="font-semibold">{testimonial.name}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.app}</p>
-                  </div>
+        <Carousel 
+          opts={{ align: "start", loop: true }}
+          className="w-full max-w-6xl mx-auto"
+        >
+          <CarouselContent>
+            {testimonials.map((testimonial, index) => (
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <div className="p-4">
+                  <Card className="testimonial-card h-full bg-background flex flex-col">
+                    <CardContent className="p-8 flex-1 flex flex-col">
+                      <blockquote className="text-xl text-foreground flex-1">
+                        "{testimonial.quote}"
+                      </blockquote>
+                      <div className="mt-8 flex items-center gap-4">
+                        <Image
+                          src={testimonial.avatar}
+                          alt={testimonial.name}
+                          width={56}
+                          height={56}
+                          className="w-14 h-14"
+                          data-ai-hint={testimonial.aiHint}
+                        />
+                        <div>
+                          <p className="font-semibold text-lg">{testimonial.name}</p>
+                          <p className="text-base text-muted-foreground">{testimonial.app}</p>
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
                 </div>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2" />
+          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2" />
+        </Carousel>
       </div>
     </section>
   );

@@ -9,6 +9,7 @@ import { Logo } from '@/components/Logo';
 import { cn } from '@/lib/utils';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 const navLinks = [
   { href: '/how-it-works', label: 'How It Works' },
@@ -25,14 +26,14 @@ export function Header() {
 
   useGSAP(() => {
     gsap.fromTo('.header-anim', 
-      { y: -100, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.1 }
+      { y: -120, opacity: 0 }, 
+      { y: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.1, delay: 0.5 }
     );
   }, []);
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -47,44 +48,44 @@ export function Header() {
         isScrolled || isMenuOpen ? 'bg-background/80 backdrop-blur-sm border-b' : 'bg-transparent'
       )}
     >
-      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto flex h-24 items-center justify-between px-4 md:px-6">
         <Logo className="header-anim" />
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map((link, index) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                'header-anim text-sm font-medium transition-colors hover:text-primary',
+                'header-anim text-lg font-medium transition-colors hover:text-primary',
                 pathname === link.href ? 'text-primary' : 'text-muted-foreground'
               )}
-              style={{'--delay': `${index * 0.1}s`} as React.CSSProperties}
             >
               {link.label}
             </Link>
           ))}
         </nav>
         <div className="hidden md:flex items-center gap-2">
-            <Button variant="ghost" asChild className="header-anim">
+            <ThemeSwitcher className="header-anim"/>
+            <Button variant="ghost" asChild className="header-anim text-lg">
                 <Link href="#">Log in</Link>
             </Button>
-            <Button asChild className="header-anim">
+            <Button asChild className="header-anim text-lg" size="lg">
                 <Link href="#">Sign Up</Link>
             </Button>
         </div>
         <Button variant="ghost" size="icon" className="md:hidden" onClick={toggleMenu} aria-label="Toggle menu">
-          {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          {isMenuOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
         </Button>
       </div>
       {isMenuOpen && (
         <div className="md:hidden">
-          <nav className="flex flex-col items-center gap-6 py-8 bg-background border-t">
+          <nav className="flex flex-col items-center gap-8 py-8 bg-background border-t">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  'text-lg font-medium transition-colors hover:text-primary',
+                  'text-xl font-medium transition-colors hover:text-primary',
                    pathname === link.href ? 'text-primary' : 'text-muted-foreground'
                 )}
                 onClick={() => setIsMenuOpen(false)}
@@ -92,13 +93,14 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-            <div className="flex flex-col gap-4 w-full px-8">
-                 <Button variant="ghost" asChild size="lg">
+            <div className="flex flex-col gap-6 w-full px-8 mt-4">
+                 <Button variant="ghost" asChild size="lg" className="text-xl">
                     <Link href="#" onClick={() => setIsMenuOpen(false)}>Log in</Link>
                 </Button>
-                <Button asChild size="lg">
+                <Button asChild size="lg" className="text-xl">
                     <Link href="#" onClick={() => setIsMenuOpen(false)}>Sign Up</Link>
                 </Button>
+                <ThemeSwitcher className="mx-auto"/>
             </div>
           </nav>
         </div>
