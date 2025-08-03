@@ -1,7 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { FloatingLabelInput } from "@/components/FloatingLabelInput";
 import { FloatingLabelTextarea } from "@/components/FloatingLabelTextarea";
@@ -18,9 +15,9 @@ export default function SupportPage() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-16 items-start">
-          <div>
-            <h2 className="text-4xl font-bold mb-8 font-display">Contact Us</h2>
+        <div className="grid md:grid-cols-2 gap-16 items-center max-w-5xl mx-auto">
+          <div className="text-left">
+            <h2 className="text-4xl font-bold mb-8 font-display text-center">Contact Us</h2>
             <form className="space-y-8">
               <FloatingLabelInput id="name" type="text" placeholder=" " label="Your Name" />
               <FloatingLabelInput id="email" type="email" placeholder=" " label="Your Email" />
@@ -30,7 +27,7 @@ export default function SupportPage() {
           </div>
 
           <div className="space-y-10">
-             <h2 className="text-4xl font-bold mb-8 font-display">Our Information</h2>
+             <h2 className="text-4xl font-bold mb-8 font-display text-center">Our Information</h2>
             <div className="flex items-start gap-6">
               <Mail className="h-8 w-8 text-primary mt-1 flex-shrink-0" />
               <div>

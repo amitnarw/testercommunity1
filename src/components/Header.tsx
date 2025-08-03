@@ -52,13 +52,13 @@ export function Header() {
     >
       <div className="container mx-auto flex h-24 items-center justify-between px-4 md:px-6">
         <Logo className="header-anim" />
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-2 lg:gap-6 md:flex">
           {navLinks.map((link, index) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                'header-anim text-lg font-medium transition-colors hover:text-primary',
+                'header-anim text-base font-medium transition-colors hover:text-primary',
                 pathname === link.href ? 'text-primary' : 'text-muted-foreground'
               )}
             >
