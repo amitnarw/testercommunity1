@@ -25,21 +25,29 @@ export function Footer() {
               </Button>
             </div>
           </div>
-          <div className="lg:col-span-8 grid grid-cols-2 md:grid-cols-3 gap-8">
+          <div className="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="space-y-4">
               <h4 className="font-semibold text-lg">Product</h4>
               <ul className="space-y-3">
                 <li><Link href="/how-it-works" className="text-base text-muted-foreground hover:text-foreground">How It Works</Link></li>
-                <li><Link href="/#pricing" className="text-base text-muted-foreground hover:text-foreground">Pricing</Link></li>
+                <li><Link href="/plans" className="text-base text-muted-foreground hover:text-foreground">Plans</Link></li>
+                <li><Link href="/testers" className="text-base text-muted-foreground hover:text-foreground">Testers</Link></li>
                 <li><Link href="/faq" className="text-base text-muted-foreground hover:text-foreground">FAQ</Link></li>
               </ul>
             </div>
             <div className="space-y-4">
               <h4 className="font-semibold text-lg">Company</h4>
               <ul className="space-y-3">
-                <li><Link href="/blog" className="text-base text-muted-foreground hover:text-foreground">Blog</Link></li>
-                <li><Link href="/support" className="text-base text-muted-foreground hover:text-foreground">Support</Link></li>
                  <li><Link href="#" className="text-base text-muted-foreground hover:text-foreground">About Us</Link></li>
+                 <li><Link href="/blog" className="text-base text-muted-foreground hover:text-foreground">Blog</Link></li>
+                 <li><Link href="/support" className="text-base text-muted-foreground hover:text-foreground">Support</Link></li>
+              </ul>
+            </div>
+             <div className="space-y-4">
+              <h4 className="font-semibold text-lg">Resources</h4>
+              <ul className="space-y-3">
+                <li><Link href="/resources" className="text-base text-muted-foreground hover:text-foreground">Developer Resources</Link></li>
+                <li><Link href="#" className="text-base text-muted-foreground hover:text-foreground">Documentation</Link></li>
               </ul>
             </div>
             <div className="space-y-4">
