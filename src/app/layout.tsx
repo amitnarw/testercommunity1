@@ -1,11 +1,17 @@
-import type {Metadata} from 'next';
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
 import './globals.css';
-import { Toaster } from "@/components/ui/toaster";
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
+import { Toaster } from '@/components/ui/toaster';
+import { GsapProvider } from '@/components/GsapProvider';
+
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'AnimateScroll',
-  description: 'An elegant, animated single-page website built with Next.js and Tailwind CSS.',
-  keywords: ['Next.js', 'React', 'Tailwind CSS', 'GSAP', 'ScrollTrigger', 'Animated Website'],
+  title: 'TestersCommunity - Get Your App Tested by Real Users',
+  description: 'Meet the 14-day closed testing requirement for your Android app with real testers from around the world.',
+  keywords: ['Android', 'Google Play', 'app testing', 'closed testing', '14-day testing', 'app developers'],
 };
 
 export default function RootLayout({
@@ -14,16 +20,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-      </head>
-      <body className="font-body antialiased bg-background text-foreground">
-        {children}
-        <Toaster />
+    <html lang="en">
+      <body className={inter.className}>
+        <GsapProvider>
+          <Header />
+          <main>{children}</main>
+          <Footer />
+          <Toaster />
+        </GsapProvider>
       </body>
     </html>
   );
