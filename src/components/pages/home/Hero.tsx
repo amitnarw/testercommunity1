@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import Image from "next/image";
 
 export function Hero() {
     
@@ -33,7 +34,7 @@ export function Hero() {
             <p className="hero-anim text-lg text-muted-foreground max-w-2xl mx-auto mt-8">
               Effortlessly meet Google's 14-day closed testing requirement with our global community of verified testers. Go from testing to production faster.
             </p>
-            <div className="hero-anim flex gap-4 mt-10 justify-center">
+            <div className="hero-anim flex flex-col sm:flex-row gap-4 mt-10 justify-center items-center">
               <Button asChild size="lg">
                 <Link href="/plans">
                   View Plans
@@ -45,6 +46,11 @@ export function Hero() {
                   How It Works
                 </Link>
               </Button>
+            </div>
+            <div className="hero-anim mt-8">
+               <Link href="#" aria-label="Get it on Google Play">
+                    <Image src="/google-play-badge.png" alt="Google Play Badge" width={180} height={54} className="mx-auto" />
+                </Link>
             </div>
         </div>
       </div>
