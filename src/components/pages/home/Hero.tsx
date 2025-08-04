@@ -28,10 +28,10 @@ export function Hero() {
       <div className="hero-bg absolute inset-0 bg-[url('/bg-pattern.svg')] bg-center opacity-30 dark:opacity-10"></div>
       <div className="container mx-auto px-4 md:px-6 relative">
         <div className="max-w-4xl mx-auto text-center">
-            <h1 className="hero-anim text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl font-display">
+            <h1 className="hero-anim text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl font-display">
               Get Your Android App Tested By <span className="text-primary">Real People</span>
             </h1>
-            <p className="hero-anim text-lg text-muted-foreground max-w-2xl mx-auto mt-8">
+            <p className="hero-anim text-lg text-muted-foreground max-w-3xl mx-auto mt-8">
               Effortlessly meet Google's 14-day closed testing requirement with our global community of verified testers. Go from testing to production faster with our web platform or Android app.
             </p>
             <div className="hero-anim flex flex-col sm:flex-row gap-4 mt-10 justify-center items-center">
@@ -46,11 +46,6 @@ export function Hero() {
                   How It Works
                 </Link>
               </Button>
-            </div>
-            <div className="hero-anim mt-8">
-               <Link href="#" aria-label="Get it on Google Play">
-                    <Image src="/google-play-badge.png" alt="Google Play Badge" width={180} height={54} className="mx-auto" />
-                </Link>
             </div>
         </div>
       </div>

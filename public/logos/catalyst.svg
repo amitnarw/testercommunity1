@@ -1,0 +1,18 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0H15L30 20L15 40H0L15 20L0 0Z" fill="currentColor"/>
+<path d="M20 0H35L50 20L35 40H20L35 20L20 0Z" fill="currentColor" fill-opacity="0.7"/>
+<foreignObject x="58" y="0" width="92" height="40">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<style>
+.text-logo {
+  font-family: 'Verdana', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 40px;
+  color: currentColor;
+}
+</style>
+<p class="text-logo">Catalyst</p>
+</div>
+</foreignObject>
+</svg>

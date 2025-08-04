@@ -1,0 +1,17 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 0L25.8779 14.1221L40 20L25.8779 25.8779L20 40L14.1221 25.8779L0 20L14.1221 14.1221L20 0Z" fill="currentColor"/>
+<foreignObject x="50" y="0" width="100" height="40">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<style>
+.text-logo {
+  font-family: 'Georgia', serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 40px;
+  color: currentColor;
+}
+</style>
+<p class="text-logo">Stellar</p>
+</div>
+</foreignObject>
+</svg>

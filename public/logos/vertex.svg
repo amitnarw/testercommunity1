@@ -1,0 +1,19 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="40" fill="currentColor"/>
+<rect x="10" y="10" width="20" height="20" fill="black"/>
+<foreignObject x="50" y="0" width="100" height="40">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<style>
+.text-logo {
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 40px;
+  color: currentColor;
+  letter-spacing: 2px;
+}
+</style>
+<p class="text-logo">VERTEX</p>
+</div>
+</foreignObject>
+</svg>

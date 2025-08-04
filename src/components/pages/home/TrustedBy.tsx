@@ -2,11 +2,10 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
 
 gsap.registerPlugin(ScrollTrigger);
 
-// Note: Using real-looking but ultimately placeholder logos. 
-// In a real project, these would be actual client logos.
 const logos = [
   { name: 'Apex Innovations', src: '/logos/apex.svg' },
   { name: 'QuantumLeap', src: '/logos/quantum.svg' },
@@ -40,9 +39,11 @@ export function TrustedBy() {
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-x-8 gap-y-10 items-center">
           {logos.map((logo, index) => (
             <div key={index} className="flex justify-center">
-              <img
+              <Image
                 src={logo.src}
                 alt={logo.name}
+                width={140}
+                height={32}
                 className="h-8 object-contain opacity-50 hover:opacity-100 transition-opacity duration-300 dark:invert"
               />
             </div>

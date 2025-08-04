@@ -1,0 +1,17 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 0L0 40H10L25 10L40 40H50L30 0H20Z" fill="currentColor"/>
+<foreignObject x="55" y="0" width="95" height="40">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<style>
+.text-logo {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 40px;
+  color: currentColor;
+}
+</style>
+<p class="text-logo">Apex</p>
+</div>
+</foreignObject>
+</svg>

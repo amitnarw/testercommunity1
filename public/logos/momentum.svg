@@ -1,0 +1,18 @@
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 20C0 8.95431 8.95431 0 20 0C31.0457 0 40 8.95431 40 20C40 31.0457 31.0457 40 20 40V20H0Z" fill="currentColor"/>
+<foreignObject x="48" y="0" width="102" height="40">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<style>
+.text-logo {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 900;
+  line-height: 40px;
+  color: currentColor;
+}
+</style>
+<p class="text-logo">Momentum</p>
+</div>
+</foreignObject>
+</svg>
