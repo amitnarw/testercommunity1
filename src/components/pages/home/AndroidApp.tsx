@@ -48,7 +48,7 @@ export function AndroidApp() {
                 <div className="grid md:grid-cols-2 gap-16 items-center">
                     <div className="android-app-image">
                         <Image 
-                            src="https://images.unsplash.com/photo-1601999132473-50169745919c?q=80&w=1000&h=1000&auto=format&fit=crop&crop=faces" 
+                            src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1000&h=1000&auto=format&fit=crop" 
                             alt="Android App Screenshot"
                             width={1000}
                             height={1000}
